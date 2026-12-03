@@ -1,0 +1,7 @@
+.vagrant/
+.scannerwork/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
